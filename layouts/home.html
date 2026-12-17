@@ -1,8 +1,8 @@
 {{ define "title" }}{{ .Title }}{{ end }}
 
 {{ define "head_extra" }}
-  <link rel="stylesheet" href="{{ "/release/assets/css/pages/release-index.css"  }}" media="print" />
-  <noscript><link rel="stylesheet" href="{{ "/release/assets/css/pages/release-index.css"  }}" media="print" data-async-css /></noscript>
+  <link rel="stylesheet" href="{{ "assets/css/pages/release-index.css" | relURL }}" media="print" />
+  <noscript><link rel="stylesheet" href="{{ "assets/css/pages/release-index.css" | relURL }}" media="print" data-async-css /></noscript>
 {{ end }}
 
 {{ define "body_attrs" }} data-page="index"{{ end }}
@@ -16,5 +16,5 @@
 
 
 {{ define "scripts" }}
-  <script src="{{ "/release/assets/js/pages/release-index.js"  }}" defer></script>
+  <script src="{{ "assets/js/pages/release-index.js" | relURL }}" defer></script>
 {{ end }}
