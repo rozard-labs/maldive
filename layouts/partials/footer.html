@@ -21,8 +21,8 @@
     <nav class="footer-col d-block" aria-label="Release Chapters">
       <h2 class="footer-heading font-heading fw-700 text-white">Release Chapters</h2>
       <ul class="footer-links d-flex flex-col m-0 p-0">
-        <li><a class="no-underline" href="{{ "/" | relURL }}">Chapter index</a></li>
-        <li><a class="no-underline" href="{{ "chapter/honshu/" | relURL }}">Honshu</a></li>
+        <li><a class="no-underline" href="{{ "/" | absURL }}">Chapter index</a></li>
+        <li><a class="no-underline" href="{{ "chapter/honshu/" | absURL }}">Honshu</a></li>
       </ul>
     </nav>
     <nav class="footer-col d-block" aria-label="Help & Specs">
@@ -36,7 +36,7 @@
   <div class="footer-bottom d-flex flex-col items-start">
     <div class="footer-brand-bar d-flex flex-wrap items-center">
       <span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
-        <img src="{{ "assets/media/logo-white-64.webp" | relURL }}" alt="" width="28" height="28" loading="lazy" decoding="async">
+        <img src="{{ "assets/media/logo-white-64.webp" | absURL }}" alt="" width="28" height="28" loading="lazy" decoding="async">
         <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
       </span>
       <p class="footer-copy m-0">{{ .Site.Params.copyright }}</p>

@@ -1,6 +1,6 @@
 <header class="site-header d-flex items-center justify-between w-full">
-  <a class="brand-lockup d-inline-flex items-center no-underline" href="{{ "/" | relURL }}">
-    <img src="{{ "assets/media/logo-64.webp" | relURL }}" alt="Radova Logo" width="32" height="32" decoding="async">
+  <a class="brand-lockup d-inline-flex items-center no-underline" href="{{ "/" | absURL }}">
+    <img src="{{ "assets/media/logo-64.webp" | absURL }}" alt="Radova Logo" width="32" height="32" decoding="async">
     <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
   </a>
   <div id="primary-nav" class="header-menu">
@@ -34,9 +34,9 @@
   <div class="lang-menu">
     <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
     <ul id="lang-list" class="lang-list" hidden>
-      <li><a href="{{ "id/" | relURL }}" hreflang="id" lang="id">Bahasa Indonesia</a></li>
-      <li><a href="{{ "ar/" | relURL }}" hreflang="ar" lang="ar">العربية</a></li>
-      <li><a href="{{ "/" | relURL }}" hreflang="en" lang="en" aria-current="true">English</a></li>
+      <li><a href="{{ "id/" | absURL }}" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+      <li><a href="{{ "ar/" | absURL }}" hreflang="ar" lang="ar">العربية</a></li>
+      <li><a href="{{ "/" | absURL }}" hreflang="en" lang="en" aria-current="true">English</a></li>
     </ul>
   </div>
 </header>

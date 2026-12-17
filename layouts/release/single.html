@@ -1,8 +1,8 @@
 {{ define "title" }}{{ .Title }} | Radova Linux{{ end }}
 
 {{ define "head_extra" }}
-  <link rel="stylesheet" href="{{ "assets/css/pages/release-chapter.css" | relURL }}" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="{{ "assets/css/pages/release-chapter.css" | relURL }}" media="print" data-async-css /></noscript>
+  <link rel="stylesheet" href="{{ "assets/css/pages/release-chapter.css" | absURL }}" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="{{ "assets/css/pages/release-chapter.css" | absURL }}" media="print" data-async-css /></noscript>
 {{ end }}
 
 {{ define "body_attrs" }} data-page="chapter" data-chapter="{{ .Params.chapter_slug | default "shikoku" }}"{{ end }}
@@ -10,7 +10,7 @@
 {{ define "main" }}
     <section data-label="CHAPTER OVERVIEW" aria-labelledby="chTitle">
       <div class="hero-spec-strip d-flex items-center justify-between flex-wrap" data-sys="{{ .Params.sys_label | default "CHAPTER 03 / 05 // SHIKOKU" }}">
-        <a href="{{ with .Parent }}{{ .RelPermalink }}{{ else }}{{ "/" | relURL }}{{ end }}" class="btn-navy is-ghost font-mono">← Kembali ke Index</a>
+        <a href="{{ with .Parent }}{{ .RelPermalink }}{{ else }}{{ "/" | absURL }}{{ end }}" class="btn-navy is-ghost font-mono">← Kembali ke Index</a>
       </div>
       <div class="rel-split">
         <div class="rel-stage d-flex flex-col justify-between" aria-hidden="true">
@@ -35,7 +35,7 @@
           </div>
           <p id="isoSpec" class="rel-spec font-mono m-0">radova-ch03-shikoku-2026.12-x86_64.iso · 1.48 GB · Kernel 6.10.4</p>
           <div>
-            <a id="downloadBtn" href="{{ "downloads/radova-ch03-shikoku-2026.12-x86_64.iso" | relURL }}" class="btn btn-primary btn-arrow rel-cta">
+            <a id="downloadBtn" href="{{ "downloads/radova-ch03-shikoku-2026.12-x86_64.iso" | absURL }}" class="btn btn-primary btn-arrow rel-cta">
               <span id="downloadText">Download ISO (2026.12)</span>
             </a>
           </div>
@@ -58,7 +58,7 @@
             <p class="m-0 text-heading">Pemangkasan daemon lanjutan &amp; profil seccomp.</p>
             <div class="d-flex flex-wrap rel-gap-2">
               <button type="button" class="btn-navy font-mono active" data-sync-tag="2026.12">Aktif di Hero ✓</button>
-              <a href="{{ "downloads/radova-ch03-shikoku-2026.12-x86_64.iso" | relURL }}" class="btn-navy is-ghost font-mono">ISO ↗</a>
+              <a href="{{ "downloads/radova-ch03-shikoku-2026.12-x86_64.iso" | absURL }}" class="btn-navy is-ghost font-mono">ISO ↗</a>
             </div>
           </div>
           <details class="bridge-cfg">
@@ -77,7 +77,7 @@
             <p class="m-0 text-heading">Kompresi initramfs zstd &amp; audit izin.</p>
             <div class="d-flex flex-wrap rel-gap-2">
               <button type="button" class="btn-navy font-mono is-ghost" data-sync-tag="2026.11">Pakai di Hero</button>
-              <a href="{{ "downloads/radova-ch03-shikoku-2026.11-x86_64.iso" | relURL }}" class="btn-navy is-ghost font-mono">ISO ↗</a>
+              <a href="{{ "downloads/radova-ch03-shikoku-2026.11-x86_64.iso" | absURL }}" class="btn-navy is-ghost font-mono">ISO ↗</a>
             </div>
           </div>
           <details class="bridge-cfg">
@@ -96,7 +96,7 @@
             <p class="m-0 text-heading">Rilis fondasi Chapter 03 Minimalis.</p>
             <div class="d-flex flex-wrap rel-gap-2">
               <button type="button" class="btn-navy font-mono is-ghost" data-sync-tag="2026.10">Pakai di Hero</button>
-              <a href="{{ "downloads/radova-ch03-shikoku-2026.10-x86_64.iso" | relURL }}" class="btn-navy is-ghost font-mono">ISO ↗</a>
+              <a href="{{ "downloads/radova-ch03-shikoku-2026.10-x86_64.iso" | absURL }}" class="btn-navy is-ghost font-mono">ISO ↗</a>
             </div>
           </div>
           <details class="bridge-cfg">
@@ -112,14 +112,14 @@
       <div class="wp-card">
         <div class="wp-wrap">
           <div class="wp-stage">
-            <img id="wpMainImg" src="{{ "assets/history/library.jpg" | relURL }}" alt="Shikoku — 01 Daylight" width="1280" height="720" decoding="async" />
+            <img id="wpMainImg" src="{{ "assets/history/library.jpg" | absURL }}" alt="Shikoku — 01 Daylight" width="1280" height="720" decoding="async" />
           </div>
         </div>
         <div id="wpThumbs" class="wp-thumbs d-grid" role="listbox" aria-label="Pilihan Wallpaper">
-          <button type="button" class="wp-thumb d-flex flex-col active" role="option" aria-selected="true" data-src="{{ "assets/history/library.jpg" | relURL }}" data-title="Shikoku — 01 Daylight"><div class="wp-thumb-img"><img src="{{ "assets/history/library.jpg" | relURL }}" alt="" loading="lazy" width="320" height="180" decoding="async" /></div><span class="wp-thumb-name fw-700">01 · Daylight</span></button>
-          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="{{ "assets/history/archive-map.jpg" | relURL }}" data-title="Shikoku — 02 Obsidian Night"><div class="wp-thumb-img"><img src="{{ "assets/history/archive-map.jpg" | relURL }}" alt="" loading="lazy" width="320" height="180" decoding="async" /></div><span class="wp-thumb-name fw-700">02 · Obsidian Night</span></button>
-          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="{{ "assets/history/terminal.jpg" | relURL }}" data-title="Shikoku — 03 Blueprint"><div class="wp-thumb-img"><img src="{{ "assets/history/terminal.jpg" | relURL }}" alt="" loading="lazy" width="320" height="180" decoding="async" /></div><span class="wp-thumb-name fw-700">03 · Blueprint</span></button>
-          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="{{ "assets/history/programmer.jpg" | relURL }}" data-title="Shikoku — 04 Crimson Motif"><div class="wp-thumb-img"><img src="{{ "assets/history/programmer.jpg" | relURL }}" alt="" loading="lazy" width="320" height="180" decoding="async" /></div><span class="wp-thumb-name fw-700">04 · Crimson Motif</span></button>
+          <button type="button" class="wp-thumb d-flex flex-col active" role="option" aria-selected="true" data-src="{{ "assets/history/library.jpg" | absURL }}" data-title="Shikoku — 01 Daylight"><div class="wp-thumb-img"><img src="{{ "assets/history/library.jpg" | absURL }}" alt="" loading="lazy" width="320" height="180" decoding="async" /></div><span class="wp-thumb-name fw-700">01 · Daylight</span></button>
+          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="{{ "assets/history/archive-map.jpg" | absURL }}" data-title="Shikoku — 02 Obsidian Night"><div class="wp-thumb-img"><img src="{{ "assets/history/archive-map.jpg" | absURL }}" alt="" loading="lazy" width="320" height="180" decoding="async" /></div><span class="wp-thumb-name fw-700">02 · Obsidian Night</span></button>
+          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="{{ "assets/history/terminal.jpg" | absURL }}" data-title="Shikoku — 03 Blueprint"><div class="wp-thumb-img"><img src="{{ "assets/history/terminal.jpg" | absURL }}" alt="" loading="lazy" width="320" height="180" decoding="async" /></div><span class="wp-thumb-name fw-700">03 · Blueprint</span></button>
+          <button type="button" class="wp-thumb d-flex flex-col" role="option" aria-selected="false" data-src="{{ "assets/history/programmer.jpg" | absURL }}" data-title="Shikoku — 04 Crimson Motif"><div class="wp-thumb-img"><img src="{{ "assets/history/programmer.jpg" | absURL }}" alt="" loading="lazy" width="320" height="180" decoding="async" /></div><span class="wp-thumb-name fw-700">04 · Crimson Motif</span></button>
         </div>
         <div class="card-dock d-flex items-center justify-between flex-wrap rel-gap-3">
           <strong id="wpActiveTitle" class="text-heading">Shikoku — 01 Daylight</strong>
@@ -130,7 +130,7 @@
               <button type="button" class="swatch d-inline-flex items-center" data-copy="#F3F5F2"><span class="swatch-dot" data-swatch="#F3F5F2"></span>#F3F5F2</button>
               <button type="button" class="swatch d-inline-flex items-center" data-copy="#A80D1E"><span class="swatch-dot" data-swatch="#A80D1E"></span>#A80D1E</button>
             </div>
-            <a href="{{ "downloads/radova-ch03-shikoku-wallpapers-4k.tar.zst" | relURL }}" class="btn-navy is-ghost font-mono">Download 4K Pack ↗</a>
+            <a href="{{ "downloads/radova-ch03-shikoku-wallpapers-4k.tar.zst" | absURL }}" class="btn-navy is-ghost font-mono">Download 4K Pack ↗</a>
           </div>
         </div>
       </div>
@@ -177,7 +177,7 @@
         <div class="bridge-stage">
           <article class="bridge-panel" data-bridge-panel="0">
             <div class="bridge-visual">
-              <img src="{{ "assets/history/terminal.jpg" | relURL }}" alt="Beban ringan peziarah" loading="lazy" width="760" height="420" decoding="async" />
+              <img src="{{ "assets/history/terminal.jpg" | absURL }}" alt="Beban ringan peziarah" loading="lazy" width="760" height="420" decoding="async" />
               <span class="bridge-visual-tag">01 / Beban ringan peziarah</span>
             </div>
             <div class="bridge-panel-body">
@@ -198,7 +198,7 @@
           </article>
           <article class="bridge-panel" data-bridge-panel="1" data-panel-hidden="true">
             <div class="bridge-visual">
-              <img src="{{ "assets/history/library.jpg" | relURL }}" alt="Gerbang kuil yang terjaga" loading="lazy" width="760" height="420" decoding="async" />
+              <img src="{{ "assets/history/library.jpg" | absURL }}" alt="Gerbang kuil yang terjaga" loading="lazy" width="760" height="420" decoding="async" />
               <span class="bridge-visual-tag">02 / Gerbang kuil yang terjaga</span>
             </div>
             <div class="bridge-panel-body">
@@ -221,7 +221,7 @@ NoNewPrivileges=yes">Salin</button>
           </article>
           <article class="bridge-panel" data-bridge-panel="2" data-panel-hidden="true">
             <div class="bridge-visual">
-              <img src="{{ "assets/history/archive-map.jpg" | relURL }}" alt="Jalur setapak yang jelas" loading="lazy" width="760" height="420" decoding="async" />
+              <img src="{{ "assets/history/archive-map.jpg" | absURL }}" alt="Jalur setapak yang jelas" loading="lazy" width="760" height="420" decoding="async" />
               <span class="bridge-visual-tag">03 / Jalur setapak yang jelas</span>
             </div>
             <div class="bridge-panel-body">
@@ -256,7 +256,7 @@ COMPRESSION=&quot;zstd&quot;">Salin</button>
           <p class="m-0">{{ .Params.description }}</p>
         </a>
         {{ else }}
-        <a href="{{ "chapter/honshu/" | relURL }}" class="cont-card d-block no-underline">
+        <a href="{{ "chapter/honshu/" | absURL }}" class="cont-card d-block no-underline">
           <div class="rel-xs font-mono text-muted">← // PREVIOUS CHAPTER</div>
           <h3 class="m-0">CH.02 — Honshu (本州)</h3>
           <p class="m-0">Lebih seimbang untuk beban kerja institusi harian.</p>
@@ -270,7 +270,7 @@ COMPRESSION=&quot;zstd&quot;">Salin</button>
           <p class="m-0">{{ .Params.description }}</p>
         </a>
         {{ else }}
-        <a href="{{ "chapter/kyushu/" | relURL }}" class="cont-card d-block no-underline">
+        <a href="{{ "chapter/kyushu/" | absURL }}" class="cont-card d-block no-underline">
           <div class="rel-xs font-mono text-muted">NEXT CHAPTER // →</div>
           <h3 class="m-0">CH.04 — Kyushu (九州)</h3>
           <p class="m-0">Fokus pada klaster multi-server &amp; failover otomatis.</p>
@@ -281,5 +281,5 @@ COMPRESSION=&quot;zstd&quot;">Salin</button>
 {{ end }}
 
 {{ define "scripts" }}
-  <script src="{{ "assets/js/pages/release-chapter.js" | relURL }}" defer></script>
+  <script src="{{ "assets/js/pages/release-chapter.js" | absURL }}" defer></script>
 {{ end }}

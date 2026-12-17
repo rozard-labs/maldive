@@ -1,8 +1,8 @@
 {{ define "title" }}{{ .Title }}{{ end }}
 
 {{ define "head_extra" }}
-  <link rel="stylesheet" href="{{ "assets/css/pages/release-index.css" | relURL }}" media="print" />
-  <noscript><link rel="stylesheet" href="{{ "assets/css/pages/release-index.css" | relURL }}" media="print" data-async-css /></noscript>
+  <link rel="stylesheet" href="{{ "assets/css/pages/release-index.css" | absURL }}" media="print" />
+  <noscript><link rel="stylesheet" href="{{ "assets/css/pages/release-index.css" | absURL }}" media="print" data-async-css /></noscript>
 {{ end }}
 
 {{ define "body_attrs" }} data-page="index"{{ end }}
@@ -25,8 +25,8 @@
           <p class="m-0">Chapter utama Long-Term Support bagi perpustakaan, arsip, dan museum — menyeimbangkan kecepatan, zero-trust, dan dukungan 5 tahun.</p>
           <p class="rel-spec font-mono m-0">x86_64 · Kernel 6.12.4 LTS · Update 2026.12</p>
           <div class="d-flex flex-wrap items-center rel-gap-3">
-            <a href="{{ "chapter/honshu/" | relURL }}" class="btn btn-primary btn-arrow">Buka Chapter</a>
-            <a href="{{ "downloads/radova-ch02-honshu-2026.12-x86_64.iso" | relURL }}" class="btn-navy is-ghost font-mono">Download ISO</a>
+            <a href="{{ "chapter/honshu/" | absURL }}" class="btn btn-primary btn-arrow">Buka Chapter</a>
+            <a href="{{ "downloads/radova-ch02-honshu-2026.12-x86_64.iso" | absURL }}" class="btn-navy is-ghost font-mono">Download ISO</a>
           </div>
         </div>
       </div>
@@ -42,7 +42,7 @@
       <div class="rel-split">
         <div class="spine-pane d-flex flex-col justify-between">
           <div id="spineList" class="spine-list rel d-flex flex-col">
-            <a href="{{ "chapter/hokkaido/" | relURL }}"
+            <a href="{{ "chapter/hokkaido/" | absURL }}"
                class="spine-row d-flex items-center justify-between no-underline"
                data-channel="lts"
                data-code="CH.01"
@@ -65,7 +65,7 @@
               </div>
               <span class="spine-kanji shrink-0" aria-hidden="true">北海道</span>
             </a>
-            <a href="{{ "chapter/honshu/" | relURL }}"
+            <a href="{{ "chapter/honshu/" | absURL }}"
                class="spine-row d-flex items-center justify-between no-underline focused"
                data-channel="lts"
                data-code="CH.02"
@@ -88,7 +88,7 @@
               </div>
               <span class="spine-kanji shrink-0" aria-hidden="true">本州</span>
             </a>
-            <a href="{{ "chapter/shikoku/" | relURL }}"
+            <a href="{{ "chapter/shikoku/" | absURL }}"
                class="spine-row d-flex items-center justify-between no-underline"
                data-channel="stable"
                data-code="CH.03"
@@ -111,7 +111,7 @@
               </div>
               <span class="spine-kanji shrink-0" aria-hidden="true">四國</span>
             </a>
-            <a href="{{ "chapter/kyushu/" | relURL }}"
+            <a href="{{ "chapter/kyushu/" | absURL }}"
                class="spine-row d-flex items-center justify-between no-underline"
                data-channel="stable"
                data-code="CH.04"
@@ -134,7 +134,7 @@
               </div>
               <span class="spine-kanji shrink-0" aria-hidden="true">九州</span>
             </a>
-            <a href="{{ "chapter/okinawa/" | relURL }}"
+            <a href="{{ "chapter/okinawa/" | absURL }}"
                class="spine-row d-flex items-center justify-between no-underline"
                data-channel="stable"
                data-code="CH.05"
@@ -186,7 +186,7 @@
             </div>
           </div>
           <div>
-            <a id="inspLink" href="{{ "chapter/honshu/" | relURL }}" class="btn btn-primary btn-arrow">Buka Dossier Chapter</a>
+            <a id="inspLink" href="{{ "chapter/honshu/" | absURL }}" class="btn btn-primary btn-arrow">Buka Dossier Chapter</a>
           </div>
         </aside>
       </div>
@@ -194,5 +194,5 @@
 {{ end }}
 
 {{ define "scripts" }}
-  <script src="{{ "assets/js/pages/release-index.js" | relURL }}" defer></script>
+  <script src="{{ "assets/js/pages/release-index.js" | absURL }}" defer></script>
 {{ end }}
