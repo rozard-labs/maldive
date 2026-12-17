@@ -1,0 +1,42 @@
+<header class="site-header d-flex items-center justify-between w-full">
+  <a class="brand-lockup d-inline-flex items-center no-underline" href="{{ "/" | relURL }}">
+    <img src="{{ "assets/media/logo-64.webp" | relURL }}" alt="Radova Logo" width="32" height="32" decoding="async">
+    <span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
+  </a>
+  <div id="primary-nav" class="header-menu">
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list d-flex items-center">
+        <li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
+        <li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
+        <li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
+        <li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
+        <li><a class="no-underline" href="{{ .RelPermalink }}" aria-current="page">Release</a></li>
+        <li><a class="no-underline" href="https://devel.radova.org/release/">Release</a></li>
+      </ul>
+    </nav>
+    <div class="dropdown navbar rel">
+      <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
+      <div class="menu-arrow" aria-hidden="true"></div>
+      <div class="dropdown-content">
+        <a class="d-content-h" href="https://devel.radova.org/about/">About</a>
+        <a class="d-content-r" href="https://devel.radova.org/about/history">History</a>
+        <a class="d-content-c" href="https://devel.radova.org/about/contact">Contact</a>
+      </div>
+    </div>
+  </div>
+  <button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+    <svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Switch to dark mode</span>
+  </button>
+  <button type="button" class="nav-toggle flex-col items-center justify-center m-0 p-0" aria-label="Open navigation menu" aria-controls="primary-nav" aria-expanded="false">
+    <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    <span class="visually-hidden">Open navigation menu</span>
+  </button>
+  <div class="lang-menu">
+    <button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
+    <ul id="lang-list" class="lang-list" hidden>
+      <li><a href="{{ "id/" | relURL }}" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+      <li><a href="{{ "ar/" | relURL }}" hreflang="ar" lang="ar">العربية</a></li>
+      <li><a href="{{ "/" | relURL }}" hreflang="en" lang="en" aria-current="true">English</a></li>
+    </ul>
+  </div>
+</header>

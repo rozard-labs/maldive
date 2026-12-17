@@ -1,0 +1,47 @@
+{{- $filter := where .Sections "Params.chapter" ">" 0 -}}
+{{- $sorted := $filter.ByParam "chapter" -}}
+
+{{- range first 1 $sorted.Reverse -}}
+
+    {{ $long := .Params.longitude }}
+    {{ $lati := .Params.latitude  }}
+    {{ $chap := .Params.chapter  }}
+    {{ $take := (index .Params.download 0).main }}
+
+    <section data-label="LATEST UPDATE" aria-labelledby="featTitle">
+        <hr class="rel-rule" /><h2 class="sr-only">Latest Update</h2>
+        <div class="rel-split">
+            <div class="rel-stage d-flex flex-col justify-between" aria-hidden="true">
+                <span class="rel-kanji">本州</span>
+                <div class="rel-canvas d-flex items-center justify-center">
+                    {{- with .Page.Resources.Get "map.svg" -}}
+                        {{- .Content | safeHTML -}}
+                    {{- end -}}
+                </div>
+                <div class="card-dock d-flex justify-between flex-wrap rel-gap-2 font-mono">
+                    <span> Longitude {{ $long }}° · Latitude {{ $lati }}° <strong class="text-heading">// CH.{{ $chap }} · {{ .Title }}</strong></span>
+                </div>
+            </div>
+            <div class="rel-pane d-flex flex-col justify-center">
+                <div><span class="hero-chip d-inline-flex items-center font-mono fw-700">Current Chapter</span></div>
+                <h1 id="featTitle" class="m-0">Chapter {{ $chap }} — {{ strings.ToUpper .Title }}</h1>
+                <p class="m-0">{{ .Description }}</p>
+                <ul class="rel-spec font-mono m-0">
+                    {{- range .Params.feature -}}
+                       <li class="feat-item">{{ . }}</li>  
+                    {{- end -}}
+                </li>
+                <div class="d-flex flex-wrap items-center rel-gap-3">
+                    <a href="{{ $take }}" target="_blank" class="btn btn-primary btn-arrow">Download</a>
+                    <a href="{{ .RelPermalink  }}" class="btn-navy is-ghost font-mono">Explore Chapter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{{- end -}}
+
+
+
+
+

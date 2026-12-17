@@ -1,0 +1,74 @@
+/* ==========================================================================
+   RADOVA LINUX — CORE (assets/css/legacy/core.css)
+   Shared, NAMESPACED design tokens and opt-in utilities for the engine
+   generator. Deliberately contains NO global element rules (html, body, h1,
+   a, img, :root colour tokens, .container ...) so it can never override the
+   inline critical CSS of a page. Everything here is prefixed `--rdv-` / `.rdv-`.
+   Pure Vanilla CSS, no build step.
+   ========================================================================== */
+
+/* === @core: tokens === */
+:root {
+  /* Brand */
+  --rdv-navy: #0e0347;
+  --rdv-navy-deep: #0b0711;
+  --rdv-navy-surface: #150b52;
+  --rdv-red: #a10000;
+  --rdv-red-dark: #6d0000;
+  --rdv-red-bright: #ff6b74;
+
+  /* Semantic (light) */
+  --rdv-surface-page: #ffffff;
+  --rdv-surface-subtle: #f7f6ff;
+  --rdv-surface-card: #ffffff;
+  --rdv-text: #0e0347;
+  --rdv-text-muted: #5b5a78;
+  --rdv-text-kicker: #a10000;
+  --rdv-hairline: rgba(14, 3, 71, 0.12);
+
+  /* Type */
+  --rdv-font-heading: "Lato", "Lato Fallback", system-ui, -apple-system, sans-serif;
+  --rdv-font-body: "Roboto Variable", "Roboto Fallback", system-ui, -apple-system, sans-serif;
+  --rdv-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Shape */
+  --rdv-radius-sm: 4px;
+  --rdv-radius-md: 12px;
+  --rdv-radius-lg: 16px;
+  --rdv-radius-pill: 999px;
+}
+
+:root[data-theme="dark"] {
+  --rdv-surface-page: #0b0711;
+  --rdv-surface-subtle: #150b52;
+  --rdv-surface-card: #120c24;
+  --rdv-text: #ffffff;
+  --rdv-text-muted: #c4c0d4;
+  --rdv-text-kicker: #ff6b74;
+  --rdv-hairline: rgba(196, 192, 212, 0.18);
+}
+
+/* === @core: container (opt-in) === */
+.rdv-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+/* === @core: utilities (opt-in) === */
+.rdv-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.rdv-hairline-top { border-top: 1px solid var(--rdv-hairline); }
+.rdv-hairline-bottom { border-bottom: 1px solid var(--rdv-hairline); }
+.rdv-pill { border-radius: var(--rdv-radius-pill); }

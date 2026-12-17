@@ -1,0 +1,231 @@
+html,
+:root {
+    --pico-font-size: 100% !important;
+    font-size: 100% !important;
+}
+body > main {
+    padding-block: 0;
+}
+section {
+    margin-bottom: 0;
+}
+article {
+    margin-bottom: 0;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+[type="button"],
+[type="submit"],
+[type="reset"],
+button {
+    width: auto;
+    background: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+    font: inherit;
+    box-shadow: none;
+}
+:where(a:not([role="button"])) {
+    text-decoration: none;
+}
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+html,
+:root {
+    --pico-font-size: 100% !important;
+    font-size: 100% !important;
+    --font-heading: "Lato", system-ui, -apple-system, sans-serif;
+    --font-body: "Roboto Variable", system-ui, -apple-system, sans-serif;
+}
+body {
+    font-family: var(--font-body);
+    font-weight: 400;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+}
+h1,
+h2 {
+    font-weight: 900;
+}
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+}
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+    margin: 0;
+    padding: 0;
+    background-color: var(--surface-page);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+ul[class],
+ol[class],
+dl[class],
+figure,
+blockquote {
+    margin: 0;
+    padding: 0;
+}
+ul[class],
+ol[class],
+ul[class] li,
+ol[class] li {
+    list-style: none;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+dt,
+dd,
+article {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    color: var(--text-heading);
+    margin: 0 0 1rem;
+    text-wrap: balance;
+}
+h1 {
+    font-size: clamp(2.25rem, 5vw, 56px);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+h2 {
+    font-size: clamp(2rem, 4vw, 48px);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+}
+h3 {
+    font-size: clamp(1.25rem, 2.2vw, 24px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+h1 span,
+h2 span {
+    color: var(--text-accent);
+}
+p {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text-muted);
+    margin: 0 0 1rem;
+}
+.lead {
+    font-size: clamp(1.125rem, 1.8vw, 20px);
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+a {
+    color: var(--text-heading);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+a:hover {
+    color: var(--red-700);
+}
+:focus-visible {
+    outline: 2px solid var(--red-600);
+    outline-offset: 3px;
+}
+.visually-hidden {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+    background: transparent !important;
+}
+.skip-link {
+    position: absolute;
+    top: -4rem;
+    inset-inline-start: 1rem;
+    z-index: 1000;
+    padding: 0.5rem 1rem;
+    background: var(--red-900);
+    color: var(--white);
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.skip-link:focus {
+    top: 0.75rem;
+}
+body > main,
+main {
+    margin: 0;
+    padding: 0;
+    counter-reset: section-counter;
+}
+[dir="rtl"] * {
+    letter-spacing: normal !important;
+}
+html {
+    scroll-padding-block-start: 5.5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+input,
+select,
+textarea {
+    margin-bottom: 0;
+}

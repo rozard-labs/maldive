@@ -1,0 +1,12 @@
+baseURL = "https://radova/release"
+languageCode = "id"
+defaultContentLanguage = "id"
+title = "Radova Linux — OS Release Chapters"
+enableRobotsTXT = true
+
+[params]
+  description = "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
+  author = "almuhdilkarim"
+  copyright = "© 2026 yuros.org · Released under the MIT License"
+  wikiURL = "https://wiki.radova.org"
+  defaultISO = "https://sourceforge.net/projects/memora/files/radova-linux-2026.11.06-x86_64.iso/download"

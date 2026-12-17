@@ -1,0 +1,198 @@
+{{ define "title" }}{{ .Title }}{{ end }}
+
+{{ define "head_extra" }}
+  <link rel="stylesheet" href="{{ "assets/css/pages/release-index.css" | relURL }}" media="print" />
+  <noscript><link rel="stylesheet" href="{{ "assets/css/pages/release-index.css" | relURL }}" media="print" data-async-css /></noscript>
+{{ end }}
+
+{{ define "body_attrs" }} data-page="index"{{ end }}
+
+{{ define "main" }}
+    <section data-label="FEATURED CHAPTER" aria-labelledby="featTitle">
+      <hr class="rel-rule" /><h2 class="sr-only">Featured Chapter</h2>
+      <div class="rel-split">
+        <div class="rel-stage d-flex flex-col justify-between" aria-hidden="true">
+          <span class="rel-kanji">本州</span>
+          <div class="rel-canvas d-flex items-center justify-center"><svg aria-hidden="true" class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="16" y1="110" x2="304" y2="110" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><line x1="160" y1="12" x2="160" y2="208" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><path class="draw-stroke" d="M242,20 L260,48 L250,104 L232,148 L194,168 L142,172 L86,188 L46,180 L56,154 L106,142 L158,132 L194,108 L212,66 L218,28 Z" stroke="var(--red-600)" stroke-width="1.6" stroke-linejoin="round" fill="var(--red-600)" fill-opacity="0.06"/></svg></div>
+          <div class="card-dock d-flex justify-between flex-wrap rel-gap-2 font-mono">
+            <span>36.2048° N · 138.2529° E // <strong class="text-heading">CH.02 · HONSHU</strong></span>
+            <span>LTS · FLAGSHIP</span>
+          </div>
+        </div>
+        <div class="rel-pane d-flex flex-col justify-center">
+          <div><span class="hero-chip d-inline-flex items-center font-mono fw-700">Active Chapter · LTS · Flagship</span></div>
+          <h1 id="featTitle" class="m-0">Chapter 02 — Honshu</h1>
+          <p class="m-0">Chapter utama Long-Term Support bagi perpustakaan, arsip, dan museum — menyeimbangkan kecepatan, zero-trust, dan dukungan 5 tahun.</p>
+          <p class="rel-spec font-mono m-0">x86_64 · Kernel 6.12.4 LTS · Update 2026.12</p>
+          <div class="d-flex flex-wrap items-center rel-gap-3">
+            <a href="{{ "chapter/honshu/" | relURL }}" class="btn btn-primary btn-arrow">Buka Chapter</a>
+            <a href="{{ "downloads/radova-ch02-honshu-2026.12-x86_64.iso" | relURL }}" class="btn-navy is-ghost font-mono">Download ISO</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-label="ARCHIPELAGO CHAPTERS" aria-label="Archipelago Chapters">
+      <hr class="rel-rule" /><h2 class="sr-only">Archipelago Chapters</h2>
+      <div id="filterBar" class="rel-filters d-flex flex-wrap" role="tablist">
+        <button role="tab" type="button" class="btn-navy font-mono active" data-channel="all">Semua (5)</button>
+        <button role="tab" type="button" class="btn-navy is-ghost font-mono" data-channel="lts">LTS</button>
+        <button role="tab" type="button" class="btn-navy is-ghost font-mono" data-channel="stable">Stable</button>
+      </div>
+      <div class="rel-split">
+        <div class="spine-pane d-flex flex-col justify-between">
+          <div id="spineList" class="spine-list rel d-flex flex-col">
+            <a href="{{ "chapter/hokkaido/" | relURL }}"
+               class="spine-row d-flex items-center justify-between no-underline"
+               data-channel="lts"
+               data-code="CH.01"
+               data-num="01"
+               data-island="Hokkaido"
+               data-badge="LTS"
+               data-summary="Dirancang bagi server arsip dingin yang menyala 24/7 dengan kontrol suhu ketat dan umur media penyimpanan panjang."
+               data-latest="2026.12 (Kernel 6.12.4)"
+               data-focus="Ketahanan Cold-Storage &amp; Disiplin Termal"
+               data-essence="Ketahanan dingin"
+               data-svg="M160,26 L186,62 L244,88 L272,78 L256,114 L224,132 L198,174 L170,158 L138,166 L114,192 L88,198 L74,172 L100,148 L88,120 L122,94 L136,56 Z">
+              <span class="spine-node" aria-hidden="true"></span>
+              <div class="min-w-0 rel-grow">
+                <div class="d-flex items-center flex-wrap rel-gap-2">
+                  <span class="rel-xs font-mono fw-700 text-heading">CH.01</span>
+                  <strong class="text-heading">Hokkaido</strong>
+                  <span class="rel-xs font-mono text-muted">LTS</span>
+                </div>
+                <div class="spine-focus text-muted">Ketahanan Cold-Storage &amp; Disiplin Termal</div>
+              </div>
+              <span class="spine-kanji shrink-0" aria-hidden="true">北海道</span>
+            </a>
+            <a href="{{ "chapter/honshu/" | relURL }}"
+               class="spine-row d-flex items-center justify-between no-underline focused"
+               data-channel="lts"
+               data-code="CH.02"
+               data-num="02"
+               data-island="Honshu"
+               data-badge="LTS · Flagship"
+               data-summary="Chapter utama Long-Term Support bagi perpustakaan, arsip, dan museum — menyeimbangkan kecepatan, zero-trust, dan dukungan 5 tahun."
+               data-latest="2026.12 (Kernel 6.12.4)"
+               data-focus="Tulang Punggung Institusional &amp; Throughput Tinggi"
+               data-essence="Presisi jalur utama"
+               data-svg="M242,20 L260,48 L250,104 L232,148 L194,168 L142,172 L86,188 L46,180 L56,154 L106,142 L158,132 L194,108 L212,66 L218,28 Z">
+              <span class="spine-node" aria-hidden="true"></span>
+              <div class="min-w-0 rel-grow">
+                <div class="d-flex items-center flex-wrap rel-gap-2">
+                  <span class="rel-xs font-mono fw-700 text-heading">CH.02</span>
+                  <strong class="text-heading">Honshu</strong>
+                  <span class="rel-xs font-mono text-muted">LTS · Flagship</span>
+                </div>
+                <div class="spine-focus text-muted">Tulang Punggung Institusional &amp; Throughput Tinggi</div>
+              </div>
+              <span class="spine-kanji shrink-0" aria-hidden="true">本州</span>
+            </a>
+            <a href="{{ "chapter/shikoku/" | relURL }}"
+               class="spine-row d-flex items-center justify-between no-underline"
+               data-channel="stable"
+               data-code="CH.03"
+               data-num="03"
+               data-island="Shikoku"
+               data-badge="Stable"
+               data-summary="Edisi super ringkas yang memangkas layanan tak perlu demi permukaan serangan terkecil dan boot cepat."
+               data-latest="2026.12 (Kernel 6.10.4)"
+               data-focus="Minimalisme Ziarah &amp; Pengerasan Tanpa Bloat"
+               data-essence="Minimalisme ziarah"
+               data-svg="M64,148 L96,96 L154,78 L210,68 L266,88 L252,138 L218,160 L188,134 L148,136 L112,172 L82,168 Z">
+              <span class="spine-node" aria-hidden="true"></span>
+              <div class="min-w-0 rel-grow">
+                <div class="d-flex items-center flex-wrap rel-gap-2">
+                  <span class="rel-xs font-mono fw-700 text-heading">CH.03</span>
+                  <strong class="text-heading">Shikoku</strong>
+                  <span class="rel-xs font-mono text-muted">Stable</span>
+                </div>
+                <div class="spine-focus text-muted">Minimalisme Ziarah &amp; Pengerasan Tanpa Bloat</div>
+              </div>
+              <span class="spine-kanji shrink-0" aria-hidden="true">四國</span>
+            </a>
+            <a href="{{ "chapter/kyushu/" | relURL }}"
+               class="spine-row d-flex items-center justify-between no-underline"
+               data-channel="stable"
+               data-code="CH.04"
+               data-num="04"
+               data-island="Kyushu"
+               data-badge="Stable"
+               data-summary="Dioptimalkan bagi klaster multi-node institusi dengan failover sub-detik dan replikasi sinkron otomatis."
+               data-latest="2026.12 (Kernel 6.12.4)"
+               data-focus="Ketahanan Geotermal &amp; Klaster Toleran Gangguan"
+               data-essence="Ketahanan geotermal"
+               data-svg="M158,24 L212,46 L222,102 L198,152 L184,200 L154,194 L146,162 L124,178 L108,144 L126,106 L106,80 L132,46 Z">
+              <span class="spine-node" aria-hidden="true"></span>
+              <div class="min-w-0 rel-grow">
+                <div class="d-flex items-center flex-wrap rel-gap-2">
+                  <span class="rel-xs font-mono fw-700 text-heading">CH.04</span>
+                  <strong class="text-heading">Kyushu</strong>
+                  <span class="rel-xs font-mono text-muted">Stable</span>
+                </div>
+                <div class="spine-focus text-muted">Ketahanan Geotermal &amp; Klaster Toleran Gangguan</div>
+              </div>
+              <span class="spine-kanji shrink-0" aria-hidden="true">九州</span>
+            </a>
+            <a href="{{ "chapter/okinawa/" | relURL }}"
+               class="spine-row d-flex items-center justify-between no-underline"
+               data-channel="stable"
+               data-code="CH.05"
+               data-num="05"
+               data-island="Okinawa"
+               data-badge="Stable"
+               data-summary="Dirancang bagi perpustakaan cabang di daerah terpencil dengan koneksi tak menentu melalui sinkronisasi mesh tahan putus."
+               data-latest="2026.12 (Kernel 6.11.4)"
+               data-focus="Sinkronisasi Edge Maritim &amp; Mesh Latensi Rendah"
+               data-essence="Jaringan maritim"
+               data-svg="M222,26 L242,42 L214,92 L184,132 L160,168 L128,198 L104,186 L126,148 L158,110 L190,64 Z" hidden>
+              <span class="spine-node" aria-hidden="true"></span>
+              <div class="min-w-0 rel-grow">
+                <div class="d-flex items-center flex-wrap rel-gap-2">
+                  <span class="rel-xs font-mono fw-700 text-heading">CH.05</span>
+                  <strong class="text-heading">Okinawa</strong>
+                  <span class="rel-xs font-mono text-muted">Stable</span>
+                </div>
+                <div class="spine-focus text-muted">Sinkronisasi Edge Maritim &amp; Mesh Latensi Rendah</div>
+              </div>
+              <span class="spine-kanji shrink-0" aria-hidden="true">沖縄</span>
+            </a>
+          </div>
+          <div class="card-dock d-flex items-center justify-between flex-wrap rel-gap-2">
+            <span id="pagRange" class="font-mono text-muted">CH.01–04 DARI 05</span>
+            <div id="pagBtns" class="d-flex rel-gap-2">
+              <button type="button" class="btn-navy is-ghost font-mono" data-page-nav="prev" disabled>←</button>
+              <button type="button" class="btn-navy font-mono active" data-page="1" aria-current="page">01</button>
+              <button type="button" class="btn-navy is-ghost font-mono" data-page="2">02</button>
+              <button type="button" class="btn-navy is-ghost font-mono" data-page-nav="next">→</button>
+            </div>
+          </div>
+        </div>
+        <aside class="rel-pane d-flex flex-col justify-between" aria-label="Pratinjau Chapter">
+          <div class="d-flex flex-col rel-gap-3">
+            <div class="d-flex items-center justify-between rel-gap-2">
+              <span id="inspBadge" class="hero-chip d-inline-flex items-center font-mono fw-700">LTS · Flagship</span>
+              <span id="inspCode" class="font-mono fw-700 text-heading">CH.02 // HONSHU</span>
+            </div>
+            <div id="inspSvg" class="insp-map d-flex items-center justify-center" aria-hidden="true"><svg aria-hidden="true" class="rel-svg" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="16" y1="110" x2="304" y2="110" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><line x1="160" y1="12" x2="160" y2="208" stroke="var(--red-600)" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.28"/><path class="draw-stroke" d="M242,20 L260,48 L250,104 L232,148 L194,168 L142,172 L86,188 L46,180 L56,154 L106,142 L158,132 L194,108 L212,66 L218,28 Z" stroke="var(--red-600)" stroke-width="1.6" stroke-linejoin="round" fill="var(--red-600)" fill-opacity="0.06"/></svg></div>
+            <div>
+              <h3 id="inspTitle" class="m-0">Chapter 02 — Honshu</h3>
+              <p id="inspDesc" class="m-0">Chapter utama Long-Term Support bagi perpustakaan, arsip, dan museum — menyeimbangkan kecepatan, zero-trust, dan dukungan 5 tahun.</p>
+            </div>
+            <div class="rel-meta">
+              <div class="rel-meta-row"><span class="text-muted">Update Terbaru</span><span id="inspLatest">2026.12 (Kernel 6.12.4)</span></div>
+              <div class="rel-meta-row"><span class="text-muted">Fokus OS</span><span id="inspFocus">Tulang Punggung Institusional &amp; Throughput Tinggi</span></div>
+              <div class="rel-meta-row"><span class="text-muted">Kultur Utama</span><span id="inspCulture">Presisi jalur utama</span></div>
+            </div>
+          </div>
+          <div>
+            <a id="inspLink" href="{{ "chapter/honshu/" | relURL }}" class="btn btn-primary btn-arrow">Buka Dossier Chapter</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+{{ end }}
+
+{{ define "scripts" }}
+  <script src="{{ "assets/js/pages/release-index.js" | relURL }}" defer></script>
+{{ end }}

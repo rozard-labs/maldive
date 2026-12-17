@@ -1,0 +1,93 @@
+.d-flex {
+    display: flex;
+}
+.d-inline-flex {
+    display: inline-flex;
+}
+.d-grid {
+    display: grid;
+}
+.d-block {
+    display: block;
+}
+.flex-col {
+    flex-direction: column;
+}
+.flex-wrap {
+    flex-wrap: wrap;
+}
+.items-center {
+    align-items: center;
+}
+.justify-between {
+    justify-content: space-between;
+}
+.justify-center {
+    justify-content: center;
+}
+.m-0 {
+    margin: 0;
+}
+.p-0 {
+    padding: 0;
+}
+.rel {
+    position: relative;
+}
+.w-full {
+    width: 100%;
+}
+.shrink-0 {
+    flex-shrink: 0;
+}
+.min-w-0 {
+    min-width: 0;
+}
+.font-heading {
+    font-family: var(--font-heading);
+}
+.font-mono {
+    font-family: var(--font-mono);
+}
+.fw-700 {
+    font-weight: 700;
+}
+.fw-900 {
+    font-weight: 900;
+}
+.uppercase {
+    text-transform: uppercase;
+}
+.no-underline {
+    text-decoration: none;
+}
+.text-heading {
+    color: var(--text-heading);
+}
+.text-muted {
+    color: var(--text-muted);
+}
+.bg-page {
+    background: var(--surface-page);
+}
+.items-start {
+    align-items: flex-start;
+}
+.items-end {
+    align-items: flex-end;
+}
+.mt-auto {
+    margin-top: auto;
+}
+.text-white {
+    color: var(--white);
+}
+[dir="rtl"] .font-mono,
+[dir="rtl"] .card-dock,
+[dir="rtl"] .card-dock .mini-ui,
+[dir="rtl"] .spec-card .mini-ui,
+[dir="rtl"] section[data-label]::before,
+[dir="rtl"] .manifesto-title::after,
+[dir="rtl"] .fitur-head-meta {
+    font-family: var(--font-body);
+}
