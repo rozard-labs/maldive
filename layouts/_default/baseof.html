@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ block "title" . }}{{ .Title }} — Radova release{{ end }}</title>
-  <link rel="icon" type="image/webp" href="{{ "assets/media/logo-64.webp" | relURL }}" />
+  <link rel="icon" type="image/webp" href="{{ "assets/media/logo-64.webp" | absURL }}" />
   <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="{{ .Permalink }}" />
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('radova-theme')||'light'}catch(_){document.documentElement.dataset.theme='light'}</script>
-  <link rel="preload" as="style" href="{{ "assets/css/fonts.css" | relURL }}" />
-  <link rel="stylesheet" href="{{ "assets/css/fonts.css" | relURL }}" media="print" data-async-css />
-  <link rel="stylesheet" href="{{ "assets/css/main.css" | relURL }}" />
-  <link rel="stylesheet" href="{{ "assets/css/pages/release-critical.css" | relURL }}" />
+  <link rel="preload" as="style" href="{{ "assets/css/fonts.css" | absURL }}" />
+  <link rel="stylesheet" href="{{ "assets/css/fonts.css" | absURL }}" media="print" data-async-css />
+  <link rel="stylesheet" href="{{ "assets/css/main.css" | absURL }}" />
+  <link rel="stylesheet" href="{{ "assets/css/pages/release-critical.css" | absURL }}" />
   {{ block "head_extra" . }}{{ end }}
 </head>
 <body{{ block "body_attrs" . }} data-page="index"{{ end }}>
