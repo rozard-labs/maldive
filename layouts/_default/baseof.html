@@ -25,6 +25,6 @@
   {{ partial "footer.html" . }}
 
   {{ block "scripts" . }}{{ end }}
-  <script src="{{ "assets/js/loader.js" | relURL }}" defer></script>
+  <script src="{{ "assets/js/loader.js" | absURL }}" defer></script>
 </body>
 </html>
