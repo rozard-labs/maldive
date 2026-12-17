@@ -5,7 +5,7 @@ chapter: 1
 latitude: "33.7417"
 longitude: "133.6373"
 download:
-  - main: "https://testing.com"
+  - main: "https://archive.org/download/radova-iso-latest/home/runner/work/verpack/verpack/release/output/latest/radova-linux-2026.12.17-x86_64.iso"
 feature:
   - General Desktop
   - BTRFS 
