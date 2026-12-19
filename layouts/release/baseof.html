@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang | default "id" }}" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ block "title" . }}{{ .Title }} — Radova release{{ end }}</title>
+  <link rel="icon" type="image/webp" href="{{ "https://assets.radova.org/media/logo-64.webp" | absURL }}" />
+  <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="{{ .Permalink }}" />
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('radova-theme')||'light'}catch(_){document.documentElement.dataset.theme='light'}</script>
+  <link rel="preload" as="style" href="{{ "https://assets.radova.org/css/fonts.css" | absURL }}" />
+  <link rel="stylesheet" href="{{ "https://assets.radova.org/css/fonts.css" | absURL }}" media="print" data-async-css />
+  <link rel="stylesheet" href="{{ "https://assets.radova.org/css/main.css" | absURL }}" />
+  <link rel="stylesheet" href="{{ "https://assets.radova.org/css/pages/release-critical.css" | absURL }}" />
+  {{ block "head_extra" . }}{{ end }}
+</head>
+<body{{ block "body_attrs" . }} data-page="index"{{ end }}>
+  {{ partial "header.html" . }}
+
+  <main id="main" tabindex="-1">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  {{ partial "footer.html" . }}
+
+  {{ block "scripts" . }}{{ end }}
+  <script src="{{ "https://assets.radova.org/js/loader.js" | absURL }}" defer></script>
+</body>
+</html>
